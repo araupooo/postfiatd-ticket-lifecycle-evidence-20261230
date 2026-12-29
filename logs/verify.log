@@ -1,0 +1,14 @@
+PASS C01 src/xrpld/app/tx/detail/CreateTicket.cpp:1-300 sfTicketCount ticket_count_field
+PASS C02 src/xrpld/app/tx/detail/CreateTicket.cpp:1-300 temINVALID_COUNT invalid_count
+PASS C03 src/xrpld/app/tx/detail/CreateTicket.cpp:1-300 maxValidCount max_valid_count
+PASS C04 src/xrpld/app/tx/detail/CreateTicket.cpp:1-300 isTicket is_ticket
+PASS C05 src/xrpld/app/tx/detail/CreateTicket.cpp:1-300 curTicketCount current_ticket_count
+PASS C06 src/xrpld/app/tx/detail/CreateTicket.cpp:1-300 tecDIR_FULL dir_full
+PASS C07 src/xrpld/app/tx/detail/CreateTicket.cpp:1-300 tecINSUFFICIENT_RESERVE insufficient_reserve
+PASS C08 src/xrpld/app/tx/detail/CreateTicket.cpp:1-300 firstTicketSeq first_ticket_seq
+PASS C09 src/xrpld/app/tx/detail/CreateTicket.cpp:1-300 keylet::ticket ticket_keylet
+PASS C10 src/xrpld/app/tx/detail/CreateTicket.cpp:1-300 sfTicketSequence ticket_sequence_field
+PASS C11 src/xrpld/app/tx/detail/CreateTicket.cpp:1-300 dirInsert owner_dir_insert
+PASS C12 src/xrpld/app/tx/detail/CreateTicket.cpp:1-300 CreateTicket::doApply doapply_creates
+PIN 0085a1ff885d6a446369cf73a4430f75af22be55
+TOTAL 12 citations verified, 0 failed

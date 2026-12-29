@@ -1,0 +1,17 @@
+PASS ticket_count_field
+PASS invalid_count
+PASS max_valid_count
+PASS is_ticket
+PASS current_ticket_count
+PASS dir_full
+PASS insufficient_reserve
+PASS first_ticket_seq
+PASS ticket_keylet
+PASS ticket_sequence_field
+PASS owner_dir_insert
+PASS doapply_creates
+PASS ticket_consumption
+PASS ticket_replay_rejected
+PASS out_of_order_consumption
+PASS reserve_exact_boundary
+TOTAL 16 passed, 0 failed

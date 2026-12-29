@@ -1,0 +1,2 @@
+FAIL C01 src/xrpld/app/tx/detail/CreateTicket.cpp:1-300 TAMPERED-NEEDLE ticket_count_field
+TAMPER correctly failed (expected failure)
